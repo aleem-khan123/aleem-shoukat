@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aleem Shoukat | Aspiring Data Analyst</title>
+<meta name="description" content="Portfolio of Aleem Shoukat, an aspiring Data Analyst focused on SQL, Power BI, Python and business analytics.">
+<meta property="og:title" content="Aleem Shoukat | Aspiring Data Analyst">
+<meta property="og:description" content="SQL, Power BI, Python and business analytics projects.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B1220">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314B8A6'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%230B1220' font-family='Arial' font-weight='700'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="scroll-progress" aria-hidden="true"><span></span></div>
+<header class="bar">
+  <a class="brand" href="#home">Aleem Shoukat</a>
+  <button id="menuBtn" class="icon" aria-expanded="false" aria-controls="nav" aria-label="Open menu">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="themeBtn" class="icon" aria-label="Switch theme">Theme</button>
+  <a class="btn" id="hireBtn" href="#contact">Hire me</a>
+</header>
+<main id="main">
+<section id="home" class="hero wrap">
+  <div>
+    <div class="avatar" aria-hidden="true">AS</div>
+    <p class="muted">Aleem Shoukat · Aspiring Data Analyst</p>
+    <h1>Turning Data into Insights. Insights into Better Decisions.</h1>
+    <p class="lead" id="heroText"></p>
+    <div class="row">
+      <a class="btn" href="#projects">Explore My Projects</a>
+      <a class="btn ghost" id="resumeBtn" href="#">Download Resume</a>
+      <a class="link" href="#contact">Contact Me</a>
+    </div>
+    <div class="row" id="social"></div>
+  </div>
+  <svg class="viz" viewBox="0 0 400 300" role="img" aria-label="Sample dashboard layout with KPI tiles, bar chart and donut chart">
+  <g fill="var(--mut)" opacity=".6"><circle cx="20" cy="20" r="4"/><circle cx="34" cy="20" r="4"/><circle cx="48" cy="20" r="4"/></g>
+  <g fill="var(--bg)" stroke="var(--line)">
+    <rect x="20" y="40" width="108" height="50" rx="8"/><rect x="148" y="40" width="108" height="50" rx="8"/><rect x="276" y="40" width="104" height="50" rx="8"/>
+    <rect x="20" y="104" width="240" height="176" rx="10"/><rect x="276" y="104" width="104" height="176" rx="10"/>
+  </g>
+  <g stroke="none">
+    <g fill="var(--mut)" opacity=".5"><rect x="32" y="52" width="40" height="6" rx="3"/><rect x="160" y="52" width="40" height="6" rx="3"/><rect x="288" y="52" width="40" height="6" rx="3"/></g>
+    <g fill="var(--teal)"><rect x="32" y="66" width="64" height="12" rx="4"/><rect x="160" y="66" width="52" height="12" rx="4"/><rect x="288" y="66" width="60" height="12" rx="4"/></g>
+    <g fill="var(--teal)" opacity=".9"><rect x="36" y="210" width="22" height="50" rx="4"/><rect x="72" y="180" width="22" height="80" rx="4"/><rect x="108" y="198" width="22" height="62" rx="4"/><rect x="144" y="156" width="22" height="104" rx="4"/><rect x="180" y="174" width="22" height="86" rx="4"/><rect x="216" y="140" width="22" height="120" rx="4"/></g>
+  </g>
+  <polyline points="47,196 83,166 119,184 155,142 191,160 227,126" fill="none" stroke="var(--cyan)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke-width="12" transform="rotate(-90 328 170)">
+    <circle cx="328" cy="170" r="30" stroke="var(--line)"/>
+    <circle cx="328" cy="170" r="30" stroke="var(--teal)" stroke-dasharray="110 188.5"/>
+    <circle cx="328" cy="170" r="30" stroke="var(--cyan)" stroke-dasharray="50 188.5" stroke-dashoffset="-110"/>
+  </g>
+  <g fill="var(--mut)" opacity=".5"><rect x="292" y="225" width="70" height="6" rx="3"/><rect x="292" y="242" width="56" height="6" rx="3"/><rect x="292" y="259" width="64" height="6" rx="3"/></g>
+</svg>
+</section>
+<section id="about" class="wrap"><h2>About</h2><div id="aboutBox"></div></section>
+<section id="skills" class="wrap"><h2>Skills and technologies</h2><div class="grid" id="skillsBox"></div></section>
+<section id="projects" class="wrap"><h2>Featured projects</h2><div class="row" id="filters" role="group" aria-label="Filter projects"></div><div class="grid" id="projectsBox"></div></section>
+<section id="experience" class="wrap"><h2>Experience</h2><ol class="line" id="expBox"></ol><h2>Education</h2><div id="eduBox"></div></section>
+<section id="certifications" class="wrap"><h2>Certifications</h2><div class="grid" id="certBox"></div></section>
+<section id="contact" class="wrap"><h2>Let's work together</h2><p class="lead" id="contactText"></p><div class="row" id="contactBox"></div></section>
+</main>
+<footer class="wrap foot"><p id="footText"></p><a href="#home">Back to top</a></footer>
+<button class="back-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+<dialog id="cs" aria-labelledby="csTitle"><button class="btn ghost" id="csClose">Close</button><div id="csBody"></div></dialog>
+<noscript><p class="wrap">Please turn on JavaScript to view the portfolio content.</p></noscript>
+<script src="js/portfolio-data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
