@@ -25,18 +25,22 @@ window.PORTFOLIO = {
   // To add a project: copy one block, change the fields, keep the commas.
   // status: "Completed" | "In progress" | "Planned". Empty links are hidden.
   // Optional case:{} fields: dataset, quality, workflow, implementation, methods, kpis, findings, recommendations, limitations, learned
-  projects: [
+    projects: [
     { id:"commerce360", title:"Commerce360: Business Performance & Decision Analytics Platform", categories:["Data Analytics","Power BI","SQL","Python"], status:"In progress",
-      problem:"Business data is split across sales, customers, products and inventory.", objective:"Bring these areas into one end-to-end analytics project.",
-      tools:["SQL","Power BI","Excel / Power Query","Python","AI-assisted workflow"], tasks:["Sales and profitability","Customer behaviour","Product performance","Inventory and operations"],
-      outcome:"In progress. Results will be added when the project is finished.", image:"", github:"", demo:"", case:{} },
-        { id:"cyclistic", title:"Cyclistic Bike-Share Case Study", categories:["Data Analytics","Python","Power BI"], status:"Completed",
-            problem:"Business data is split across many areas.",
+      problem:"Business data is split across many areas.",
       objective:"One end-to-end analytics project.",
       tools:["SQL","Power BI","Python","Excel"],
       tasks:["Sales","Customers","Products"],
       outcome:"In progress. Results coming soon.",
-      image:"assets/projects/cyclistic.png", github:"https://github.com/aleem-khan123/cyclistic-bike-share-case-study", demo:"",
+      image:"", github:"", demo:"", case:{} },
+
+    { id:"cyclistic", title:"Cyclistic Bike-Share Case Study", categories:["Data Analytics","Python","Power BI"], status:"Completed",
+      problem:"How to turn casual riders into annual members?",
+      objective:"Compare rider types and suggest actions.",
+      tools:["Python","Pandas","Power BI"],
+      tasks:["Data cleaning","Rider comparison","Dashboard"],
+      outcome:"Members ride on weekdays. Casual riders ride longer, on weekends.",
+      image:"assets/projects/Cyclistic.png", github:"https://github.com/aleem-khan123/cyclistic-bike-share-case-study", demo:"",
       case:{
         dataset:"12 months of public Cyclistic (Divvy) trip data, from April 2020 to March 2021. The 12 monthly files were checked, matched in format, and joined into one dataset.",
         quality:"Some records had missing values, and some had missing station or location details. Station ID columns had different data types across months, so I made them the same before joining. I also checked for duplicate ride IDs.",
@@ -49,12 +53,13 @@ window.PORTFOLIO = {
         limitations:"The data covers only one 12-month period. It has no customer age, job or other personal details. It shows how people ride, but not why a casual rider does not become a member. Some records have missing station or location information.",
         learned:"I practised a full analysis from start to finish: preparing and cleaning data, analysing it, building a dashboard, and turning the findings into clear business advice."
       } },
-        { id:"fraud", title:"Credit Card Fraud Detection", categories:["Data Science","Python"], status:"Completed",
-      problem:"Fraud is very rare, so the data is heavily imbalanced and hard to learn from.",
-      objective:"Build and compare models that find fraudulent card transactions.",
-      tools:["Python","Scikit-learn","Random Forest","Logistic Regression","SMOTE","Streamlit"],
-      tasks:["Data cleaning","Imbalanced data handling","Model comparison","Streamlit dashboard"],
-      outcome:"Random Forest was the best model: 94.12% precision, 81.63% recall and 96.30% ROC-AUC.",
+
+    { id:"fraud", title:"Credit Card Fraud Detection", categories:["Data Science","Python"], status:"Completed",
+      problem:"Fraud is rare, so the data is imbalanced.",
+      objective:"Build and compare fraud detection models.",
+      tools:["Python","Scikit-learn","SMOTE","Streamlit"],
+      tasks:["Data cleaning","Model comparison","Dashboard"],
+      outcome:"Random Forest was best: 94.12% precision, 81.63% recall.",
       image:"assets/projects/credit-card-fraud.png", github:"https://github.com/aleem-khan123/credit-card-fraud-detection-ml", demo:"",
       case:{
         dataset:"credit card transactions file (creditcard.csv) with 284,807 records and 30 features. The target column is Class: 0 means legitimate (284,315 records) and 1 means fraud (492 records).",
@@ -68,12 +73,13 @@ window.PORTFOLIO = {
         limitations:"Recall is 81.63%, so some fraud is still missed. The fraud class is very small (492 cases), so results can change with a different split. I did not tune the models in depth, and the data is a past dataset, not live bank data.",
         learned:"I practised handling imbalanced data, comparing models with precision, recall and ROC-AUC, using SMOTE, and building a Streamlit dashboard."
       } },
-        { id:"segmentation", title:"Customer Segmentation (PCA and K-Means)", categories:["Data Science","Python"], status:"Completed",
-      problem:"A store has customer data but does not know which customers are alike.",
-      objective:"Group customers into 4 types so a business can plan better offers.",
-      tools:["Python","Scikit-learn","PCA","K-Means","Streamlit","Tableau"],
-      tasks:["Data cleaning and scaling","PCA","K-Means clustering","Customer personas","Streamlit dashboard"],
-      outcome:"Found 4 customer groups, from high-value customers to budget-conscious customers.",
+
+    { id:"segmentation", title:"Customer Segmentation (PCA and K-Means)", categories:["Data Science","Python"], status:"Completed",
+      problem:"Which customers are alike?",
+      objective:"Group customers into 4 types.",
+      tools:["Python","PCA","K-Means","Streamlit"],
+      tasks:["Scaling","PCA","Clustering"],
+      outcome:"Found 4 customer groups.",
       image:"assets/projects/customer-seg.png", github:"https://github.com/aleem-khan123/customer-segmentation-kmeans-pca", demo:"",
       case:{
         dataset:"Mall Customers dataset with 200 records and 5 columns: CustomerID, Gender, Age, Annual Income and Spending Score.",
@@ -87,12 +93,13 @@ window.PORTFOLIO = {
         limitations:"The dataset is small (200 records) and is a practice dataset, not real company data. Two PCA components keep only about 60% of the information, so some detail is lost.",
         learned:"I practised unsupervised learning, scaling, PCA, choosing the number of clusters, turning clusters into business personas, and building a Streamlit dashboard."
       } },
-        { id:"sales-dashboard", title:"Sales Performance Dashboard", categories:["Excel","Data Analytics"], status:"Completed",
-      problem:"Managers need a quick way to see how sales are doing.",
-      objective:"Build an Excel dashboard that shows sales by month, region and product category.",
+
+    { id:"sales-dashboard", title:"Sales Performance Dashboard", categories:["Excel","Data Analytics"], status:"Completed",
+      problem:"Managers need a quick view of sales.",
+      objective:"Excel dashboard for sales by month, region and category.",
       tools:["Excel","Pivot Tables","Slicers"],
-      tasks:["Data cleaning","Pivot tables","Interactive dashboard","Month-over-month KPIs"],
-      outcome:"A clear dashboard that shows top regions and categories, and sales ups and downs over time.",
+      tasks:["Cleaning","Pivot tables","KPIs"],
+      outcome:"Shows top regions, categories and sales trends.",
       image:"assets/projects/sales-dashboard.png", github:"https://github.com/aleem-khan123/Sales-performance-Dashboard-", demo:"",
       case:{
         dataset:"Superstore Sales dataset from Kaggle. Fields used: Order Date, Region, Product Category, Sales Revenue and Units Sold. This was a task in the Elevvo Pathways Internship 2025.",
@@ -102,16 +109,17 @@ window.PORTFOLIO = {
         methods:"Pivot table summaries, trend analysis over time, comparison across regions and categories, and month-over-month (MoM) change.",
         kpis:"Total sales, total units sold, and MoM change. MoM change shows how sales moved from one month to the next.",
         findings:"Some regions and categories performed much better than others. Monthly sales showed seasonal ups and downs. MoM change made it easy to see growth and decline over time. The dashboard gave quick answers for decision-making.",
-        recommendations:"Give more attention to the top regions and categories, and look at the weaker ones to find out why. Plan stock and campaigns around the busy months. (Edit these to match your own report.)",
+        recommendations:"Give more attention to the top regions and categories, and look at the weaker ones to find out why. Plan stock and campaigns around the busy months.",
         limitations:"The Superstore dataset is a sample dataset, not real company data. The dashboard is in Excel, so it does not update by itself when new data arrives.",
         learned:"I learned how to clean data for pivot tables, build an interactive dashboard with slicers, and use KPIs like MoM change to explain business results."
       } },
-        { id:"sql-sales", title:"SQL-Based Product Sales Analysis", categories:["SQL","Data Analytics"], status:"Completed",
-      problem:"A music store wants to know which tracks, countries and genres bring in the most sales.",
-      objective:"Use SQL to answer business questions about top tracks, revenue by country, monthly trends, popular genres and sales reps.",
-      tools:["SQL","SQLite","DB Browser for SQLite"],
-      tasks:["Top-selling tracks","Revenue by country","Monthly sales trends","Best-selling track per country","Most popular genre","Sales rep revenue"],
-      outcome:"Found that a few genres and countries lead sales, sales go up and down by month, and countries like different tracks.",
+
+    { id:"sql-sales", title:"SQL-Based Product Sales Analysis", categories:["SQL","Data Analytics"], status:"Completed",
+      problem:"Which tracks, countries and genres sell most?",
+      objective:"Answer sales questions with SQL.",
+      tools:["SQL","SQLite"],
+      tasks:["Top tracks","Revenue by country","Monthly trends"],
+      outcome:"A few genres and countries lead sales.",
       image:"assets/projects/sql-sales.png", github:"https://github.com/aleem-khan123/SQL-Based-Analysis-of-Product-Sales-Task-03-Elevvo-Pathways-", demo:"",
       case:{
         dataset:"Chinook sample database (SQLite). Tables used: Invoice, InvoiceLine, Customer, Track, Genre and Employee. This was Task 03 of the Elevvo Pathways Internship 2025.",
@@ -121,7 +129,7 @@ window.PORTFOLIO = {
         methods:"JOINs, GROUP BY, ORDER BY, SUM aggregation, LIMIT, and strftime to group sales by month.",
         kpis:"Total quantity sold per track, revenue per country (sum of invoice totals), monthly revenue, and purchases per genre.",
         findings:"A few genres led sales. A few countries brought in most of the revenue. Monthly sales were fairly even with some spikes. Different countries preferred different tracks. The top tracks (for example Balls to the Wall and Snowblind) sold 2 copies each.",
-        recommendations:"Focus marketing on the top countries and the leading genres. Look at the months with spikes to learn what caused them. (Edit these to match your own report.)",
+        recommendations:"Focus marketing on the top countries and the leading genres. Look at the months with spikes to learn what caused them.",
         limitations:"Chinook is a small sample database, not real company data. The 'best track per country' query lists all tracks, so only the top row per country is the answer. The sales rep query needs a JOIN fix and a re-check before the ranking is trusted.",
         learned:"I practised JOINs, grouping and aggregation, and learned to turn a business question into a SQL query and test it step by step."
       } }
